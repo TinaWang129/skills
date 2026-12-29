@@ -167,6 +167,24 @@
 | [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) | 1,594 | 口播粗剪：废话录音挑最佳遍剪成竖屏成片，21 风格+逐词字幕+交付自查；**主要跑 Mac，Windows 未实测**，先学方法。 |
 | [talsiach/take-one](https://github.com/talsiach/take-one) | 591 | 一句话出短片：免费纯代码路线+网页审片间，真人真景可选付费模型（花钱先报价）；README 带联盟链接别顺着注册。 |
 | [riponcm/CharAI](https://github.com/riponcm/CharAI) | 28 | 2D 角色动画引擎：一个文件定角色、脚本导演动作情绪，浏览器零依赖；角色一致性零成本，卡通解说新画法小试。 |
+| [021gink/short-drama-ai-skills](https://github.com/021gink/short-drama-ai-skills) | 102 | 短剧提示词技能库：分镜/角色一致性/场景/风格/审核筛查分类齐全，配合 Seedance 等平台；**许可证未标明，只学方法**。 |
+| [lixiaoxiao9888-create/manju-laoli-custom-packs](https://github.com/lixiaoxiao9888-create/manju-laoli-custom-packs) | 23 | 漫剧老李定制双包：韩系电影感全流程+唯美资产分镜，纯规则包；横屏为主，生成花积分。 |
+| [mangaflow-drama/mangaflow-cli-skills](https://github.com/mangaflow-drama/mangaflow-cli-skills) | 75 | 漫剧平台技能：自然语言指挥拆分镜、画布生成、剪辑导出，先审再花钱；**绑定平台，费用先核清**。 |
+| [Scorpio-meow/ListenMiao](https://github.com/Scorpio-meow/ListenMiao) | 5 | 本地字幕转写：视频/录音转可校对字幕和逐字稿，数据不出本机，Docker 部署；star 少先小试。 |
+| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 25,445 | 短剧漫剧一站式平台：无限画布剧本分镜+3D白模预演+角色场景资产+逐镜生成，Windows EXE 本地部署；**工具免费，生成接模型 API 按量收费**。 |
+| [Forget-C/Jellyfish](https://github.com/Forget-C/Jellyfish) | 7,804 | AI 短剧工作台：剧本拆解+分镜+角色一致性管理+视频生成，带 MCP；Docker 部署，生成花模型钱。 |
+| [xuanyustudio/LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | 2,744 | 本地短剧助手：下载即用、数据不出本机，接 Seedance 2.0/万相/Vidu/可灵；工具免费，生成按 API 收费。 |
+| [DU8866-nice/awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | 63 | AI 短剧工具大全：按剧本/分镜/一致性/生成/配音口型/剪辑/合规分类，每周刷新 star 与更新时间；找工具先查它。 |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 25,420 | 长视频切短：播客/访谈/课程自动剪成抖音小红书短片，带字幕封面文案，本地优先+MCP；AI 分析自备 key 或本地离线。 |
+| [buxuku/SmartSub](https://github.com/buxuku/SmartSub) | 6,443 | 本地字幕配音一站式：转写→翻译→校对→TTS配音→烧录，本地模型离线、**全流程可免费**；云端增强可选收费。 |
+| [liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | 6,053 | 视频翻译配音：识别+翻译+逐句克隆原声+保留背景音出双语成片，短剧出海英文版用；只克授权声音。 |
+| [JimLiu/baocut](https://github.com/JimLiu/baocut) | 2,026 | Agent 剪辑器：agent 操作可编辑时间线做转写/字幕/翻译/配音/剪切，人审微调；**许可证未标明**，模型自备。 |
+| [alibaba/lumenx](https://github.com/alibaba/lumenx) | 1,578 | 阿里开源 AI 短漫剧平台：剧本分析提取角色/场景/道具、角色三视图与场景定调图、分镜视频、多音色配音、时间线合成；MIT 可商用，**工具免费，生成接模型 API 按量收费**。和 Toonflow 对照看它怎么锁资产。 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 137,229 | 开源版 ElevenLabs：声音克隆/设计、视频配音、转写、有声书全在本机，646 种语言，有桌面版；AGPL-3.0。**只克隆自己或已授权的声音**，README 有付费入口别顺着付费。 |
+| [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) | 6,566 | 桌面短视频工厂：AI 一键生成产品营销与泛内容短视频、批量自动剪辑，Windows/macOS 中文界面；AGPL-3.0，生成可能接模型 API 花钱。 |
+| [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw) | 5,216 | 通用 AIGC 视频引擎：剧本→分镜→资产→成片流水线，漫剧/广告/电商都能做；Elastic License 2.0（可自用可卖成品，不能包装成 SaaS），生成接模型 API 花钱。 |
+| [shuyu-labs/BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) | 2,524 | 大香蕉漫剧工场：先锁角色/场景资产再用首尾关键帧控镜头，反对抽卡；**PolyForm 非商业免费，商用需授权**，模型调用按量付费，README 带付费课程广告。 |
+| [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) | 1,791 | 电商短视频工具：一张产品图出带货视频，免密钥本地改字幕价格，导出 SRT/VTT 与剪映草稿，带 MCP 和 Agent Skill；AGPL-3.0，AI 生成镜头接 API 可能计费。 |
 
 ## 自动化 / n8n
 
@@ -238,6 +256,10 @@
 | [cb274709726/short-video-factors](https://github.com/cb274709726/short-video-factors) | 1 | 爆款因素分析：62 项有出处因素逐项审选题/脚本/分镜，附本地 CSV 对照；**许可证未标明，只学方法**。 |
 | [oil-oil/oil-video](https://github.com/oil-oil/oil-video) | 80 | 动效讲解视频：免费 3 种风格（白板/macOS/iOS，MIT 可商用），中文说明；完整功能 Pro 付费，先用免费版。 |
 | [Jackywxsz/motioncool](https://github.com/Jackywxsz/motioncool) | 258 | 中文讲解动画：口播稿变动画先看关键帧再本地导出，免费 3 套画风；**Pro ¥59 解锁 11 套，竖屏画风在 Pro**。 |
+| [mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | 5,603 | 中文收藏导出：抖音/小红书收藏、公众号文章导出、音视频转文字；**个人非商业免费，商用需许可**。 |
+| [wxkingstar/SpecFusion](https://github.com/wxkingstar/SpecFusion) | 86 | 国内开放平台 API 文档检索：20 平台 65,600+ 篇文档在 agent 里直接搜，零配置；对接国内平台查参数用。 |
+| [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,966 | 中文专家角色库：328 个 AI 专家（22 部门，含 67 个小红书/抖音/微信等中国市场原创），按需点名干活；README 带赞助广告别顺着注册。 |
+| [gitcoffee-os/postbot](https://github.com/gitcoffee-os/postbot) | 1,919 | 多平台同步发布：文章/笔记/图片/视频/音频一键发到微信/微博/头条/小红书/知乎/视频号/抖音/快手/B站等；Apache-2.0。**只发自己账号、守平台规则，别群发刷量，有封号风险。** |
 
 ## 网络安全
 
@@ -276,6 +298,10 @@
 | [WP-Security-Checklist/skill](https://github.com/WP-Security-Checklist/skill) | 1 | WordPress 安全体检：审计/讲解双模式，逐项证据+修复法，正对 Fiverr Gig A；star 小，只审授权站、默认只读。 |
 | [mghdotco/web-audit-skills](https://github.com/mghdotco/web-audit-skills) | 0 | 网站审计 7 技能：性能/SEO/安全头/WordPress 等，零依赖零 key 统一报告；star 为 0 先在自己站试，只审授权站。 |
 | [briiirussell/cybersecurity-skills](https://github.com/briiirussell/cybersecurity-skills) | 584 | 防守审计技能包：OWASP/API/依赖/云审计+报告模板，不懂安全也能跑；推自家扫描服务不用不影响，只在授权范围内用。 |
+| [engrshoaibh/owasp-security-audit-skill](https://github.com/engrshoaibh/owasp-security-audit-skill) | 19 | OWASP 审计技能：陌生项目先审再跑、新项目安全起步；star 少，只审授权项目。 |
+| [screem500/prompt-injection-auditor](https://github.com/screem500/prompt-injection-auditor) | 19 | 提示词注入审计：静态扫描+攻击目录+防御清单，查自己的提示词防不防注入；红队载荷只在授权系统用。 |
+| [wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) | 9,926 | WordPress 安全扫描器：扫核心/插件/主题已知漏洞，配漏洞数据库，有 Docker 镜像；Fiverr WP 检查 Gig 的核心武器。**只扫授权站点，漏洞库 API 有免费额度限制。** |
+| [topscoder/nuclei-wordfence-cve](https://github.com/topscoder/nuclei-wordfence-cve) | 1,314 | WordPress 漏洞模板库：96,616 条核心/插件/主题 CVE 检测模板，每日自动更新，配 nuclei 一行命令扫描；MIT。**只扫授权站点，先按严重程度过滤别全量跑。** |
 
 ## CSDN 热门榜单 Top 10（2026-12-06，截图核实）
 
@@ -319,3 +345,6 @@
 - 2026-12-24 第十九轮：[sweeps/sweep-2026-12-24.md](sweeps/sweep-2026-12-24.md)（9 条，导演级拉片 lapian + Windows 剪映草稿直读直写 + 国风工笔离线短片；另补台词手术刀、剧本前审台、章镜知情台账、SEO 审计接单、小红书写复盘闭环、公众号阅读器）
 - 2026-12-25 第二十轮：[sweeps/sweep-2026-12-25.md](sweeps/sweep-2026-12-25.md)（9 条，Remotion 动效技能 1,977 star + 16 平台真实评论调研 + 剪映安全延续版；另补腾讯 AI 红队平台 8,077 star、Snyk 扫描、n8n 节点百科、作品账本、爆款因素、视频技能预览目录）
 - 2026-12-26 第二十一轮：[sweeps/sweep-2026-12-26.md](sweeps/sweep-2026-12-26.md)（9 条，国内/出海双模式编剧 + WordPress 安全体检接单 + 零依赖网站审计；另补口播粗剪 1,594 star、一句话出短片、2D 角色动画、防守审计包、中文讲解动画两条）
+- 2026-12-27 第二十二轮：[sweeps/sweep-2026-12-27.md](sweeps/sweep-2026-12-27.md)（8 条，中文收藏导出 5,603 star + 短剧提示词技能库 + 本地字幕转写；另补漫剧老李定制双包、MangaFlow 平台技能、国内开放平台 API 检索、安全审计两件套）
+- 2026-12-28 第二十三轮：[sweeps/sweep-2026-12-28.md](sweeps/sweep-2026-12-28.md)（9 条，补收短剧平台大件 Toonflow 25,445 star + 长视频切短 AutoClip 25,420 star + 本地字幕配音 SmartSub 6,443 star；另补 Jellyfish、LocalMiniDrama、短剧工具大全、YouDub 翻译配音、BaoCut agent 剪辑、中文专家角色库）
+- 2026-12-29 第二十四轮：[sweeps/sweep-2026-12-29.md](sweeps/sweep-2026-12-29.md)（9 条，阿里 LumenX 短漫剧平台 1,578 star + 本地声音工作室 VoiceStudio 137,229 star + 短视频工厂 6,566 star；另补 DramaClaw、大香蕉漫剧工场、ClipForge 电商短视频、WPScan 与 WP 漏洞模板库、多平台同步发布 PostBot）
